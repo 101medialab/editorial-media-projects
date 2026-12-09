@@ -229,7 +229,7 @@
                   <div class="product-link">
                     <div class="product-button">
                       <a
-                        href="{{ item.data.f_link-2 }}"
+                        href="{{ item.data.f_link-2 }}"{% if item.data.f_brand == 'Calvin Klein' %} rel="sponsored"{% endif %}
                         class="link-block w-inline-block"
                       >
                         <p class="product-link-button">{{ texts.-10d26d54 }}</p>
