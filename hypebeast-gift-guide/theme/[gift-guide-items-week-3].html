@@ -298,7 +298,7 @@
                   <div class="product-link">
                     <div class="product-button">
                       <a
-                        href="{{ item.data.f_link }}"
+                        href="{{ item.data.f_link }}"{% if item.data.f_brand == 'Loro Piana' %} rel="sponsored"{% endif %}
                         class="link-block ga-event w-inline-block"
                       >
                         <p class="product-link-button">{{ texts.-10d26d54 }}</p>
